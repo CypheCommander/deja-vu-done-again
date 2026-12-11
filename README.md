@@ -8,6 +8,13 @@ A widescreen remaster of the NES classic *Déjà Vu* for PC, featuring overhaule
 - **Native Point-and-Click Mouse Support:** Smooth cursor tracking across the title screen, case file selection, inventory notebook, commands, and narrative/journal text prompts (including click-to-advance and hold-to-fast-forward).
 - **Controller & Keyboard Parity:** Full support for gamepad and keyboard navigation alongside mouse input.
 
+## Screenshots
+<img width="1920" height="1080" alt="SaveSelect" src="https://github.com/user-attachments/assets/8284ef84-c18a-4206-aeff-aa0ddbd8c8f5" />
+
+<img width="1920" height="1080" alt="MainScreen" src="https://github.com/user-attachments/assets/74eca6ec-67b7-496d-8e23-f7d05e88c4a5" />
+
+<img width="1920" height="1080" alt="Menu" src="https://github.com/user-attachments/assets/6e1fa627-2142-4143-9bdd-df239d0ef8bf" />
+
 ## Installation & Setup
 1. Download and extract the release archive into a folder of your choice (ensuring `dejavu.exe` and `SDL2.dll` remain in the same directory).
 2. Launch `dejavu.exe`. On your first run, you will be prompted to select your own legally obtained *Déjà Vu* (USA) NES ROM file via the file picker (or you can place `Deja Vu (USA).nes` directly next to `dejavu.exe` before launching).
