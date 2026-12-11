@@ -1,0 +1,19 @@
+﻿# Never commit game data
+*.nes
+*.NES
+*.sav
+*.sav.*
+dejavu_assets.dat*
+*.mss
+
+# Your own settings (dejavu.ini is the file everyone gets)
+dejavu.user.ini
+
+external/
+
+# Build output
+build/
+out/
+.vs/
+__pycache__/
+
